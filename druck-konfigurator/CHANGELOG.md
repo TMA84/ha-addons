@@ -1,5 +1,9 @@
 # Changelog
 
+## 10.61.0
+
+- Druckbett auf dem Server – gilt in jedem Browser
+
 ## 10.60.0
 
 - Orca-Filamentprofil-Werte je Slot, Lüfter-Schwellen im Datenblatt
