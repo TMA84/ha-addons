@@ -1,5 +1,9 @@
 # Changelog
 
+## 10.61.1
+
+- Druck am Drucker wiederholen: Filamentangaben im G-Code
+
 ## 10.61.0
 
 - Druckbett auf dem Server – gilt in jedem Browser
