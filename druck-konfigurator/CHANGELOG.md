@@ -1,5 +1,9 @@
 # Changelog
 
+## 10.61.2
+
+- 3MF des Designers mit ausgeschalteten Stützen wird wieder geslict: das Tool übernimmt die Stützen-Einstellung des Designers, Orca-Abbruch 155 wird erklärt
+
 ## 10.61.1
 
 - Druck am Drucker wiederholen: Filamentangaben im G-Code
