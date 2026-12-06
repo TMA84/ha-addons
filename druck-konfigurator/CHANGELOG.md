@@ -1,5 +1,9 @@
 # Changelog
 
+## 10.62.0
+
+- Druckwerte aus der 3MF des Designers: bewusst geänderte Modellwerte (Wände, Füllung, Stützen, Brim …) werden übernommen
+
 ## 10.61.2
 
 - 3MF des Designers mit ausgeschalteten Stützen wird wieder geslict: das Tool übernimmt die Stützen-Einstellung des Designers, Orca-Abbruch 155 wird erklärt
