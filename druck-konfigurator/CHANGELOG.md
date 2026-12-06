@@ -1,5 +1,9 @@
 # Changelog
 
+## 10.63.0
+
+- Kobra S1 schneller wie im Anycubic Slicer (Priorität Schnell = Anycubic-Profil), neue Priorität Maximales Tempo
+
 ## 10.62.0
 
 - Druckwerte aus der 3MF des Designers: bewusst geänderte Modellwerte (Wände, Füllung, Stützen, Brim …) werden übernommen
